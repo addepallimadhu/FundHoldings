@@ -15,7 +15,7 @@ import java.text.SimpleDateFormat;
 import java.util.List;
 
 @CrossOrigin
-@Controller
+@RestController
 @RequestMapping("/api/holding")
 public class HoldingController {
 

@@ -17,7 +17,7 @@ import java.util.Date;
 import java.util.List;
 
 @CrossOrigin
-@Controller
+@RestController
 @RequestMapping("/api/fund")
 public class FundController {
 

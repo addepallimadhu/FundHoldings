@@ -3,7 +3,7 @@ package org.newops.model;
 import lombok.*;
 import org.springframework.boot.jackson.JsonComponent;
 
-import javax.persistence.Column;
+import jakarta.persistence.Column;
 import java.lang.reflect.Array;
 import java.util.Date;
 import java.util.List;

@@ -30,7 +30,7 @@ class ExcelControllerTest {
 
         MockMultipartFile actualFile = new MockMultipartFile("file", Files.readAllBytes(path));
 
-        mockMvc.perform(multipart("/api/excel/upload/")
+        mockMvc.perform(multipart("/api/excel/upload")
                 .file(actualFile)
                 .param("type","fund")
                 .param("securityclass","dummy"))
@@ -45,7 +45,7 @@ class ExcelControllerTest {
 
         MockMultipartFile actualFile = new MockMultipartFile("file", Files.readAllBytes(path));
 
-        mockMvc.perform(multipart("/api/excel/upload/")
+        mockMvc.perform(multipart("/api/excel/upload")
                 .file(actualFile)
                 .param("type","security")
                 .param("securityclass","Equity"))
@@ -60,7 +60,7 @@ class ExcelControllerTest {
 
         MockMultipartFile actualFile = new MockMultipartFile("file", Files.readAllBytes(path));
 
-        mockMvc.perform(multipart("/api/excel/upload/")
+        mockMvc.perform(multipart("/api/excel/upload")
                 .file(actualFile)
                 .param("type","security")
                 .param("securityclass","Debt"))
@@ -75,7 +75,7 @@ class ExcelControllerTest {
 
         MockMultipartFile actualFile = new MockMultipartFile("file", Files.readAllBytes(path));
 
-        mockMvc.perform(multipart("/api/excel/upload/")
+        mockMvc.perform(multipart("/api/excel/upload")
                 .file(actualFile)
                 .param("type","security")
                 .param("securityclass","WDM"))
@@ -90,7 +90,7 @@ class ExcelControllerTest {
 
         MockMultipartFile actualFile = new MockMultipartFile("file", Files.readAllBytes(path));
 
-        mockMvc.perform(multipart("/api/excel/upload/")
+        mockMvc.perform(multipart("/api/excel/upload")
                 .file(actualFile)
                 .param("type","security")
                 .param("securityclass","PPDI"))
